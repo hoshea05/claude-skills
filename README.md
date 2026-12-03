@@ -3,7 +3,7 @@
 
 ---
 
-<a href="https://github.com/hoshea05/roundtable-skill"><img src="assets/roundtable.svg" alt="Roundtable" width="100%"></a>
+<a href="https://github.com/hoshea05/roundtable-skill"><img src="assets/roundtable.svg" alt="Roundtable" width="480"></a>
 
 ### [Roundtable](https://github.com/hoshea05/roundtable-skill)
 
@@ -13,7 +13,7 @@ Call a meeting of AI specialists (PM, architect, engineers, UX, QA, security, an
 
 ---
 
-<a href="https://github.com/hoshea05/deepseek-delegate"><img src="assets/deepseek-delegate.svg" alt="DeepSeek Delegate" width="100%"></a>
+<a href="https://github.com/hoshea05/deepseek-delegate"><img src="assets/deepseek-delegate.svg" alt="DeepSeek Delegate" width="480"></a>
 
 ### [DeepSeek Delegate](https://github.com/hoshea05/deepseek-delegate)
 
