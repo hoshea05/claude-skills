@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="DeepSeek Delegate: Claude Code leads, DeepSeek does the work. Every change is reviewed before it lands.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0369a1"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+<rect width="880" height="220" rx="20" fill="url(#g)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fff"><text x="48" y="92" font-size="44" font-weight="700">DeepSeek Delegate</text>
+<text x="48" y="140" font-size="23" opacity=".95">Claude Code leads, DeepSeek does the work.</text><text x="48" y="172" font-size="23" opacity=".95">Every change is reviewed before it lands.</text></g>
+<g transform="translate(745,110)" stroke="#fff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cy="-48" r="20" fill="#fff" stroke="none"/><path d="M0-28V2M-52 28V2H52V28M0 2V28"/><circle cx="-52" cy="46" r="17"/><circle cx="0" cy="46" r="17"/><circle cx="52" cy="46" r="17"/></g>
+</svg>
